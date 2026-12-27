@@ -47,7 +47,7 @@ header{position:relative;overflow:hidden;background:
 header::after{content:"";position:absolute;inset:0;background:
   repeating-linear-gradient(115deg,transparent 0 60px,rgba(255,255,255,.025) 60px 62px);pointer-events:none}
 .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
-.hero{padding:48px 0 40px;position:relative;z-index:1}
+.hero{padding:48px 20px 40px;position:relative;z-index:1}
 .tag{display:inline-flex;gap:8px;align-items:center;font:700 13px/1 "Barlow Condensed";letter-spacing:.18em;
   text-transform:uppercase;color:var(--red2);background:rgba(225,6,0,.1);border:1px solid rgba(225,6,0,.35);
   padding:7px 12px;border-radius:3px}
@@ -63,7 +63,8 @@ h1 span{color:var(--red)}
 .info-i span{display:block;font:700 12px/1 "Barlow Condensed";letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
 .info-i b{display:block;font:800 24px/1.1 "Barlow Condensed";text-transform:uppercase;margin-top:7px}
 .info-i small{display:block;font-size:12px;color:var(--muted);margin-top:4px;line-height:1.35}
-@media (max-width:980px){.info{grid-template-columns:1fr 1fr}.info-i.rec{grid-column:1/-1}}
+@media (max-width:400px){.info-i{padding:12px 10px}.info-i b{font-size:20px;overflow-wrap:anywhere}}
+@media (max-width:980px){.info{grid-template-columns:repeat(2,minmax(0,1fr))}.info-i.rec{grid-column:1/-1}}
 nav.tabs{display:flex;gap:6px;margin-top:28px;flex-wrap:wrap}
 nav.tabs a{font:700 15px/1 "Barlow Condensed";letter-spacing:.1em;text-transform:uppercase;text-decoration:none;
   padding:12px 18px;border:1px solid var(--line);background:var(--bg2);border-radius:3px;transition:.2s}
